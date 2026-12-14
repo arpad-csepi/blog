@@ -24,6 +24,7 @@ const imageUrl = getPostImageUrl({ id, filePath, data }, Astro.currentLocale);
       "focus-visible:no-underline focus-visible:underline-offset-0",
     ]}
   >
+<<<<<<< ours
     <img
       src={imageUrl}
       alt=""
@@ -40,6 +41,9 @@ const imageUrl = getPostImageUrl({ id, filePath, data }, Astro.currentLocale);
         "decoration-dashed underline-offset-4 group-hover:underline",
       ]}
     >
+=======
+    <Heading transition:name={toTransitionName(id)}>
+>>>>>>> upstream v7.2.1
       {title}
     </Heading>
   </a>
