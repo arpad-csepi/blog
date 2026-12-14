@@ -12,13 +12,6 @@ for (const [path, mod] of Object.entries(modules)) {
   translations[locale] = mod.default;
 }
 
-<<<<<<< ours
-/** Returns UI strings for the given locale, falling back to English. */
-export function useTranslations(locale: string = "en"): UIStrings {
-  const t = translations[locale] ?? translations["en"];
-  if (!t) throw new Error("Missing default locale translations (en).");
-  return t;
-=======
 type ResolvedStrings = { [K in keyof UIStrings]: Required<UIStrings[K]> };
 
 /**
@@ -27,10 +20,10 @@ type ResolvedStrings = { [K in keyof UIStrings]: Required<UIStrings[K]> };
  */
 export function useTranslations(locale: string = "en"): ResolvedStrings {
   const t = translations[locale] ?? translations["en"];
+  if (!t) throw new Error("Missing default locale translations (en).");
   return {
     ...t,
     post: { tableOfContents: "Table of contents", ...t.post },
     a11y: { skipTableOfContents: "Skip table of contents", ...t.a11y },
   };
->>>>>>> upstream v7.2.1
 }

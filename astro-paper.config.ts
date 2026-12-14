@@ -13,15 +13,10 @@ export default defineAstroPaperConfig({
     dir: "ltr",
   },
   posts: {
-<<<<<<< ours
     perPage: 3,
     perFeatured: 1,
     perIndex: 3,
     scheduledPostMargin: 15 * 60 * 1000,
-=======
-    perPage: 4,
-    perIndex: 4,
->>>>>>> upstream v7.2.1
   },
   features: {
     lightAndDarkMode: true,

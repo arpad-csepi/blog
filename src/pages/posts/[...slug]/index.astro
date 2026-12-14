@@ -22,11 +22,11 @@ export async function getStaticPaths() {
   const posts = await getCollection("posts");
   const sortedPosts = getSortedPosts(posts);
 
-<<<<<<< ours
   return sortedPosts.map((post, index) => {
-    const prev = index > 0 ? sortedPosts[index - 1] : undefined;
-    const next =
-      index < sortedPosts.length - 1 ? sortedPosts[index + 1] : undefined;
+    // sortedPosts is newest-first, so "older" (prev) is a higher index
+    // and "newer" (next) is a lower index.
+    const prev = sortedPosts[index + 1];
+    const next = index > 0 ? sortedPosts[index - 1] : undefined;
 
     return {
       params: { slug: getPostSlug(post.id, post.filePath) },
@@ -40,38 +40,15 @@ export async function getStaticPaths() {
             }
           : null,
         nextPost: next
-=======
-  return sortedPosts.map((post, index) => ({
-    params: { slug: getPostSlug(post.id, post.filePath) },
-    props: {
-      post,
-      // sortedPosts is newest-first, so "older" (prev) is a higher index
-      // and "newer" (next) is a lower index.
-      prevPost:
-        index < sortedPosts.length - 1
->>>>>>> upstream v7.2.1
           ? {
               id: next.id,
               title: next.data.title,
               filePath: next.filePath,
             }
           : null,
-<<<<<<< ours
       },
     };
   });
-=======
-      nextPost:
-        index > 0
-          ? {
-              id: sortedPosts[index - 1].id,
-              title: sortedPosts[index - 1].data.title,
-              filePath: sortedPosts[index - 1].filePath,
-            }
-          : null,
-    },
-  }));
->>>>>>> upstream v7.2.1
 }
 
 type AdjacentPost = {
@@ -174,17 +151,12 @@ const ogImage = new URL(getPostImageUrl(post, locale), Astro.url.origin).href;
         </ul>
         <EditPost class="flex-none sm:hidden" {hideEditPost} {post} />
       </div>
-
-      <ShareLinks />
     </div>
 
-<<<<<<< ours
-=======
     <div data-pagefind-ignore>
       <PostEnd {post} />
     </div>
 
->>>>>>> upstream v7.2.1
     <hr class="my-8 border-dashed" />
 
     <AdjacentPostNav {prevPost} {nextPost} />
