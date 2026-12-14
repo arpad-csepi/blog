@@ -30,6 +30,28 @@
   @apply max-w-app mx-auto w-full px-4;
 }
 
+/*
+ * Decorative post background (frontmatter `background`): a viewport-sized layer
+ * that is only visible in the side margins. The transparent band is the
+ * content column (max-w-app = 48rem, so 24rem each side of the centre) plus a
+ * soft edge.
+ */
+/* Also read by the side table of contents (PostToc.astro). */
+:root {
+  --post-bg-gap: 25rem;
+  --post-bg-fade: 4rem;
+}
+
+.post-bg {
+  mask-image: linear-gradient(
+    to right,
+    #000 calc(50% - var(--post-bg-gap) - var(--post-bg-fade)),
+    transparent calc(50% - var(--post-bg-gap)),
+    transparent calc(50% + var(--post-bg-gap)),
+    #000 calc(50% + var(--post-bg-gap) + var(--post-bg-fade))
+  );
+}
+
 @utility active-nav {
   @apply underline decoration-wavy decoration-2 underline-offset-8;
 }

@@ -19,6 +19,7 @@
     "format:check": "prettier --check .",
     "format": "prettier --write .",
     "lint": "eslint .",
+    "og:generate": "node scripts/generate-og-svgs.mjs",
     "upstream:check": "bash scripts/upstream.sh check",
     "upstream:update": "bash scripts/upstream.sh update"
   },

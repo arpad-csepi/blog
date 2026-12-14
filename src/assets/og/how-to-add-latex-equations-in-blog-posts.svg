@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="How to add LaTeX Equations in Astro blog posts">
+  <title>How to add LaTeX Equations in Astro blog posts</title>
+  <rect width="1200" height="630" fill="#1e1e2e" />
+  <g>
+    <path d="M -60 20 q 81 -28 163 0 t 163 0 q 81 -28 163 0 t 163 0 q 81 -28 163 0 t 163 0 q 81 -28 163 0 t 163 0 q 81 -28 163 0 t 163 0" fill="none" stroke="#a6e3a1" stroke-width="3.2" opacity="0.54" />
+    <path d="M -43 72 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0 q 43 -30 87 0 t 87 0" fill="none" stroke="#f5c2e7" stroke-width="3.0" opacity="0.53" />
+    <path d="M -265 124 q 92 -15 185 0 t 185 0 q 92 -15 185 0 t 185 0 q 92 -15 185 0 t 185 0 q 92 -15 185 0 t 185 0 q 92 -15 185 0 t 185 0" fill="none" stroke="#f38ba8" stroke-width="2.4" opacity="0.48" />
+    <path d="M -31 176 q 71 -30 142 0 t 142 0 q 71 -30 142 0 t 142 0 q 71 -30 142 0 t 142 0 q 71 -30 142 0 t 142 0 q 71 -30 142 0 t 142 0 q 71 -30 142 0 t 142 0" fill="none" stroke="#a6e3a1" stroke-width="4.4" opacity="0.57" />
+    <path d="M -104 228 q 82 -35 163 0 t 163 0 q 82 -35 163 0 t 163 0 q 82 -35 163 0 t 163 0 q 82 -35 163 0 t 163 0 q 82 -35 163 0 t 163 0" fill="none" stroke="#f5c2e7" stroke-width="3.0" opacity="0.48" />
+    <path d="M -91 280 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0 q 62 -24 124 0 t 124 0" fill="none" stroke="#f38ba8" stroke-width="4.3" opacity="0.48" />
+    <path d="M -20 332 q 79 -25 158 0 t 158 0 q 79 -25 158 0 t 158 0 q 79 -25 158 0 t 158 0 q 79 -25 158 0 t 158 0 q 79 -25 158 0 t 158 0" fill="none" stroke="#a6e3a1" stroke-width="4.9" opacity="0.35" />
+    <path d="M -331 384 q 94 -43 188 0 t 188 0 q 94 -43 188 0 t 188 0 q 94 -43 188 0 t 188 0 q 94 -43 188 0 t 188 0 q 94 -43 188 0 t 188 0 q 94 -43 188 0 t 188 0" fill="none" stroke="#f5c2e7" stroke-width="4.9" opacity="0.45" />
+    <path d="M -284 436 q 84 -43 168 0 t 168 0 q 84 -43 168 0 t 168 0 q 84 -43 168 0 t 168 0 q 84 -43 168 0 t 168 0 q 84 -43 168 0 t 168 0 q 84 -43 168 0 t 168 0" fill="none" stroke="#f38ba8" stroke-width="2.8" opacity="0.44" />
+    <path d="M -14 488 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0 q 53 -20 105 0 t 105 0" fill="none" stroke="#a6e3a1" stroke-width="3.0" opacity="0.54" />
+    <path d="M -216 540 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0 q 63 -32 125 0 t 125 0" fill="none" stroke="#f5c2e7" stroke-width="2.6" opacity="0.47" />
+    <path d="M -108 592 q 88 -45 175 0 t 175 0 q 88 -45 175 0 t 175 0 q 88 -45 175 0 t 175 0 q 88 -45 175 0 t 175 0 q 88 -45 175 0 t 175 0" fill="none" stroke="#f38ba8" stroke-width="4.1" opacity="0.53" />
+  </g>
+  <rect x="90" y="165" width="1020" height="300" rx="24" fill="#181825" fill-opacity="0.82" stroke="#a6e3a1" stroke-opacity="0.8" stroke-width="3" />
+  <g font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace">
+    <text x="600" y="298" text-anchor="middle" font-size="56" font-weight="700" fill="#cdd6f4">How to add LaTeX Equations</text>
+    <text x="600" y="368" text-anchor="middle" font-size="56" font-weight="700" fill="#cdd6f4">in Astro blog posts</text>
+  </g>
+</svg>

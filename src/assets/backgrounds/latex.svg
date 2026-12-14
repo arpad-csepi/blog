@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" fill="currentColor" font-family="'Latin Modern Math', 'STIX Two Math', 'Cambria Math', Georgia, serif">
+  <g opacity="0.18">
+    <text x="52" y="124" font-size="66" transform="rotate(-11 52 124)">ℏ</text>
+    <text x="214" y="106" font-size="28" transform="rotate(-11 214 106)">dy/dx</text>
+    <text x="347" y="100" font-size="52" transform="rotate(14 347 100)">ℏ</text>
+    <text x="544" y="90" font-size="20" transform="rotate(-2 544 90)">eⁱπ + 1 = 0</text>
+    <text x="706" y="122" font-size="40" transform="rotate(-16 706 122)">∑ₙ</text>
+    <text x="886" y="105" font-size="40" transform="rotate(10 886 105)">∫</text>
+    <text x="1023" y="75" font-size="66" transform="rotate(-10 1023 75)">∇</text>
+    <text x="1136" y="66" font-size="66" transform="rotate(6 1136 66)">≈</text>
+    <text x="1353" y="84" font-size="30" transform="rotate(-10 1353 84)">σ</text>
+    <text x="1462" y="117" font-size="30" transform="rotate(-4 1462 117)">≈</text>
+    <text x="47" y="282" font-size="24" transform="rotate(13 47 282)">F = ma</text>
+    <text x="193" y="278" font-size="40" transform="rotate(-1 193 278)">∑</text>
+    <text x="370" y="252" font-size="24" transform="rotate(-11 370 252)">∫ f dx</text>
+    <text x="523" y="233" font-size="24" transform="rotate(-17 523 233)">a² + b² = c²</text>
+    <text x="667" y="263" font-size="30" transform="rotate(-18 667 263)">σ</text>
+    <text x="830" y="252" font-size="66" transform="rotate(-2 830 252)">ℏ</text>
+    <text x="1010" y="239" font-size="40" transform="rotate(-4 1010 239)">θ</text>
+    <text x="1158" y="283" font-size="30" transform="rotate(11 1158 283)">θ</text>
+    <text x="1313" y="240" font-size="30" transform="rotate(13 1313 240)">≈</text>
+    <text x="1464" y="284" font-size="28" transform="rotate(-10 1464 284)">eⁱπ + 1 = 0</text>
+    <text x="78" y="385" font-size="30" transform="rotate(-7 78 385)">Δ</text>
+    <text x="183" y="404" font-size="30" transform="rotate(-9 183 404)">π</text>
+    <text x="366" y="394" font-size="52" transform="rotate(17 366 394)">∈</text>
+    <text x="565" y="374" font-size="40" transform="rotate(-12 565 374)">Ω</text>
+    <text x="714" y="372" font-size="40" transform="rotate(5 714 372)">λ</text>
+    <text x="871" y="389" font-size="40" transform="rotate(-1 871 389)">±</text>
+    <text x="980" y="368" font-size="66" transform="rotate(0 980 368)">π</text>
+    <text x="1195" y="389" font-size="40" transform="rotate(-3 1195 389)">Δ</text>
+    <text x="1319" y="373" font-size="66" transform="rotate(8 1319 373)">∈</text>
+    <text x="1474" y="402" font-size="40" transform="rotate(13 1474 402)">π</text>
+    <text x="38" y="579" font-size="30" transform="rotate(-11 38 579)">∈</text>
+    <text x="198" y="543" font-size="30" transform="rotate(-16 198 543)">∑</text>
+    <text x="366" y="553" font-size="52" transform="rotate(-13 366 553)">∂</text>
+    <text x="567" y="584" font-size="40" transform="rotate(6 567 584)">α</text>
+    <text x="703" y="521" font-size="28" transform="rotate(-17 703 521)">∫ f dx</text>
+    <text x="889" y="563" font-size="66" transform="rotate(17 889 563)">∑</text>
+    <text x="1015" y="565" font-size="30" transform="rotate(-7 1015 565)">∑</text>
+    <text x="1172" y="538" font-size="30" transform="rotate(-16 1172 538)">π</text>
+    <text x="1359" y="579" font-size="40" transform="rotate(-5 1359 579)">∑ₙ</text>
+    <text x="1528" y="575" font-size="24" transform="rotate(-3 1528 575)">a² + b² = c²</text>
+    <text x="85" y="703" font-size="20" transform="rotate(4 85 703)">dy/dx</text>
+    <text x="223" y="706" font-size="66" transform="rotate(-15 223 706)">β</text>
+    <text x="415" y="726" font-size="20" transform="rotate(8 415 726)">eⁱπ + 1 = 0</text>
+    <text x="531" y="723" font-size="66" transform="rotate(-15 531 723)">β</text>
+    <text x="658" y="705" font-size="28" transform="rotate(-1 658 705)">x → ∞</text>
+    <text x="856" y="706" font-size="30" transform="rotate(15 856 706)">λ</text>
+    <text x="1005" y="671" font-size="30" transform="rotate(4 1005 671)">Δ</text>
+    <text x="1196" y="686" font-size="40" transform="rotate(15 1196 686)">∮</text>
+    <text x="1322" y="710" font-size="40" transform="rotate(-11 1322 710)">Ω</text>
+    <text x="1526" y="689" font-size="40" transform="rotate(3 1526 689)">σ</text>
+    <text x="27" y="847" font-size="40" transform="rotate(12 27 847)">∇</text>
+    <text x="233" y="881" font-size="20" transform="rotate(-8 233 881)">F = ma</text>
+    <text x="372" y="831" font-size="30" transform="rotate(-10 372 831)">∂</text>
+    <text x="546" y="847" font-size="66" transform="rotate(-7 546 847)">σ</text>
+    <text x="692" y="816" font-size="28" transform="rotate(-17 692 816)">∇·E = ρ/ε₀</text>
+    <text x="819" y="863" font-size="28" transform="rotate(3 819 863)">F = ma</text>
+    <text x="1027" y="840" font-size="30" transform="rotate(-11 1027 840)">≈</text>
+    <text x="1155" y="821" font-size="24" transform="rotate(-16 1155 821)">x → ∞</text>
+    <text x="1332" y="857" font-size="20" transform="rotate(6 1332 857)">eⁱπ + 1 = 0</text>
+    <text x="1533" y="861" font-size="24" transform="rotate(-11 1533 861)">dy/dx</text>
+  </g>
+</svg>

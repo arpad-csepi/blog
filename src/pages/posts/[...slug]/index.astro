@@ -16,6 +16,7 @@ import BackToTopButton from "./_components/BackToTopButton.astro";
 import AdjacentPostNav from "./_components/AdjacentPostNav.astro";
 import PostToc from "./_components/PostToc.astro";
 import PostEnd from "@/custom/PostEnd.astro";
+import { getPostBackground } from "@/utils/getPostBackground";
 import config from "@/config";
 
 export async function getStaticPaths() {
@@ -76,11 +77,13 @@ const {
   tags,
   hideEditPost,
   hideToc,
+  background,
 } = post.data;
 
 const { Content, headings } = await render(post);
 const tocHeadings = config.features.toc && !hideToc ? headings : [];
 
+const backgroundSvg = getPostBackground(background);
 const ogImage = new URL(getPostImageUrl(post, locale), Astro.url.origin).href;
 ---
 
@@ -123,6 +126,16 @@ const ogImage = new URL(getPostImageUrl(post, locale), Astro.url.origin).href;
     </div>
 
     <div class="post-body mt-8">
+      {
+        backgroundSvg && (
+          <div
+            aria-hidden="true"
+            data-pagefind-ignore
+            class="post-bg text-accent pointer-events-none fixed inset-0 -z-10 [&>svg]:h-full [&>svg]:w-full"
+            set:html={backgroundSvg}
+          />
+        )
+      }
       <PostToc headings={tocHeadings} />
       <article
         id="article"
