@@ -203,6 +203,34 @@ const items = buildTocTree(headings);
     font-size: 0.875rem;
     line-height: 1.4;
   }
+  /* Hides the post background (frontmatter `background`) under the list, with
+     the same linear fade as .post-bg. A masked layer instead of a shadow, so
+     the edge is linear and nothing is clipped. Solid under the nav, fading out
+     over --post-bg-fade above, below and to the right. The left side is already
+     softened by .post-bg's mask, and fading there would wash out the article. */
+  .toc-side > nav::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    inset: calc(var(--post-bg-fade) * -1) calc(var(--post-bg-fade) * -1)
+      calc(var(--post-bg-fade) * -1) 0;
+    background: var(--color-background);
+    mask-image:
+      linear-gradient(
+        to right,
+        #000 calc(100% - var(--post-bg-fade)),
+        transparent
+      ),
+      linear-gradient(
+        to bottom,
+        transparent,
+        #000 var(--post-bg-fade),
+        #000 calc(100% - var(--post-bg-fade)),
+        transparent
+      );
+    mask-composite: intersect;
+  }
 
   .toc-back-to-top {
     display: flex;
