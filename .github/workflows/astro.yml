@@ -7,12 +7,17 @@ name: Deploy Astro site to Pages
 on:
   # Runs on pushes targeting the default branch
   push:
-    paths-ignore:
-      - "src/content/drafts/**"
-      - ".github/**"
-      - ".vscode/**"
-      - ".gitignore"
-      - "README.md"
+    paths:
+      - "src/**"
+      - "!src/content/drafts/**"
+      - "public/**"
+      - "astro.config.ts"
+      - "astro-paper.config.ts"
+      - "tsconfig.json"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - ".github/workflows/astro.yml"
     branches: ["main"]
 
   # Allows you to run this workflow manually from the Actions tab
