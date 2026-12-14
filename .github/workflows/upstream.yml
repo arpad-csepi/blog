@@ -1,0 +1,151 @@
+name: Upstream update
+
+on:
+  schedule:
+    # Weekly on Saturday at 06:00 UTC; a new upstream release is picked up within a week
+    - cron: "0 6 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upstream-update
+  cancel-in-progress: false
+
+env:
+  # One long-lived branch, so there is only ever one upstream PR
+  UPSTREAM_BRANCH: chore/upstream-update
+
+jobs:
+  update:
+    name: Check and update from astro-paper
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+
+    steps:
+      # The app token (not GITHUB_TOKEN) is needed so the PR triggers pr.yml
+      - name: Create app token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.RENOVATE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RENOVATE_APP_PRIVATE_KEY }}
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: Check for a new upstream release
+        id: check
+        run: |
+          base=$(node -p 'require("./package.json").astroPaper.base')
+          latest=$(bash scripts/upstream.sh latest)
+
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+
+          if [ "$base" = "$latest" ]; then
+            echo "Up to date at $base"
+            echo "update=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Skip if the update branch already carries this release. A plain
+          # text match, as the file may contain conflict markers.
+          if git fetch --quiet origin "$UPSTREAM_BRANCH" 2> /dev/null; then
+            branch_base=$(git show FETCH_HEAD:package.json |
+              sed -n 's/.*"base": *"\([^"]*\)".*/\1/p' | head -1)
+            if [ "$branch_base" = "$latest" ]; then
+              echo "$UPSTREAM_BRANCH already updated to $latest"
+              echo "update=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+
+          echo "update=true" >> "$GITHUB_OUTPUT"
+
+      - name: Apply upstream changes
+        id: apply
+        if: steps.check.outputs.update == 'true'
+        run: |
+          # Exit code 1 means merge conflicts; the markers are committed so a
+          # human can resolve them in the draft PR.
+          set +e
+          bash scripts/upstream.sh update 2>&1 | tee "$RUNNER_TEMP/update.log"
+          rc=${PIPESTATUS[0]}
+
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            echo "conflicts=false" >> "$GITHUB_OUTPUT"
+          elif grep -q '^Conflicts' "$RUNNER_TEMP/update.log"; then
+            echo "conflicts=true" >> "$GITHUB_OUTPUT"
+          else
+            exit "$rc"
+          fi
+
+      # package.json may have changed upstream; refresh the lockfile. Not
+      # possible while package.json has conflict markers.
+      - name: Setup pnpm
+        if: steps.apply.outputs.conflicts == 'false'
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Update lockfile
+        if: steps.apply.outputs.conflicts == 'false'
+        run: pnpm install --lockfile-only
+
+      - name: Commit and push
+        if: steps.check.outputs.update == 'true'
+        env:
+          LATEST: ${{ steps.check.outputs.latest }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: update astro-paper to $LATEST"
+          # Rebuilt from main for each new release; replaces the previous run
+          git push --force origin "$UPSTREAM_BRANCH"
+
+      - name: Open pull request
+        if: steps.check.outputs.update == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BASE: ${{ steps.check.outputs.base }}
+          LATEST: ${{ steps.check.outputs.latest }}
+          CONFLICTS: ${{ steps.apply.outputs.conflicts }}
+        run: |
+          {
+            echo "Updates the astro-paper theme from \`$BASE\` to \`$LATEST\`."
+            echo
+            echo "Release notes: https://github.com/satnaing/astro-paper/releases/tag/$LATEST"
+            echo "Compare: https://github.com/satnaing/astro-paper/compare/$BASE...$LATEST"
+            echo
+            if [ "$CONFLICTS" = "true" ]; then
+              echo "**Merge conflicts:** conflict markers (\`<<<<<<<\`) are committed in the files below. Resolve them, then run \`pnpm install\` to refresh the lockfile. CI fails until they are gone."
+              echo
+            fi
+            echo '```'
+            sed -n '/^Merged:/,/^Not touched/p' "$RUNNER_TEMP/update.log"
+            echo '```'
+          } > "$RUNNER_TEMP/body.md"
+          pr=$(gh pr list --head "$UPSTREAM_BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" \
+              --title "chore: update astro-paper to $LATEST" \
+              --body-file "$RUNNER_TEMP/body.md"
+            if [ "$CONFLICTS" = "true" ]; then
+              gh pr ready "$pr" --undo || true
+            else
+              gh pr ready "$pr" || true
+            fi
+          else
+            args=()
+            [ "$CONFLICTS" = "true" ] && args+=(--draft)
+            gh pr create \
+              --base main \
+              --head "$UPSTREAM_BRANCH" \
+              --title "chore: update astro-paper to $LATEST" \
+              --body-file "$RUNNER_TEMP/body.md" \
+              "${args[@]}"
+          fi
