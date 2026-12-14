@@ -7,6 +7,7 @@ tags:
   - docs
 background: latex
 description: Learn how to add LaTeX equations in Astro blog posts using Markdown, KaTeX, and remark/rehype plugins.
+ogImage: ../../assets/og/how-to-add-latex-equations-in-blog-posts.svg
 ---
 
 This document demonstrates how to use LaTeX equations in your Markdown files for AstroPaper. LaTeX is a powerful typesetting system often used for mathematical and scientific documents.
