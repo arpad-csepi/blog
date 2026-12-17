@@ -5,7 +5,7 @@
   "astroPaper": {
     "base": "v7.2.1"
   },
-  "packageManager": "pnpm@11.27.0",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": ">=22.23.4"
   },
