@@ -126,16 +126,14 @@ const ogImage = new URL(getPostImageUrl(post, locale), Astro.url.origin).href;
     </div>
 
     <div class="post-body mt-8">
-      {
-        backgroundSvg && (
-          <div
-            aria-hidden="true"
-            data-pagefind-ignore
-            class="post-bg text-accent pointer-events-none fixed inset-0 -z-10 [&>svg]:h-full [&>svg]:w-full"
-            set:html={backgroundSvg}
-          />
-        )
-      }
+      {backgroundSvg && (
+        <div
+          aria-hidden="true"
+          data-pagefind-ignore
+          class="post-bg text-accent pointer-events-none fixed inset-0 -z-10 [&>svg]:h-full [&>svg]:w-full"
+          set:html={backgroundSvg}
+        />
+      )}
       <PostToc headings={tocHeadings} />
       <article
         id="article"
@@ -156,11 +154,9 @@ const ogImage = new URL(getPostImageUrl(post, locale), Astro.url.origin).href;
     <div class="sm:my-8 sm:flex sm:items-start sm:justify-between sm:gap-8">
       <div class="mt-4 mb-8 flex items-start justify-between gap-4 sm:my-0">
         <ul class="flex flex-wrap gap-4">
-          {
-            tags.map(tag => (
-              <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />
-            ))
-          }
+          {tags.map(tag => (
+            <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />
+          ))}
         </ul>
         <EditPost class="flex-none sm:hidden" {hideEditPost} {post} />
       </div>
