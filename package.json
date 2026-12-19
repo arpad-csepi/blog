@@ -35,7 +35,7 @@
     "rehype-callouts": "^2.2.0",
     "remark-collapse": "^0.1.2",
     "remark-toc": "^9.0.0",
-    "satori": "^0.66.0",
+    "satori": "^0.67.0",
     "sharp": "^0.35.5",
     "slugify": "^1.6.9",
     "tailwindcss": "^4.3.5"
@@ -51,7 +51,7 @@
     "eslint-plugin-astro": "^3.2.1",
     "pagefind": "^1.6.0",
     "prettier": "3.10.3",
-    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^7.0.0"
   }
