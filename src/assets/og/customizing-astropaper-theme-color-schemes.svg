@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Customizing AstroPaper theme color schemes">
+  <title>Customizing AstroPaper theme color schemes</title>
+  <rect width="1200" height="630" fill="#1e1e2e" />
+  <g>
+    <rect x="547" y="7" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.38" />
+    <rect x="607" y="7" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.19" />
+    <circle cx="90" cy="90" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="187" y="67" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.50" />
+    <rect x="307" y="67" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.31" />
+    <rect x="427" y="67" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.49" />
+    <rect x="547" y="67" width="46" height="46" rx="8" fill="#fab387" opacity="0.22" />
+    <rect x="607" y="67" width="46" height="46" rx="8" fill="#fab387" opacity="0.45" />
+    <rect x="787" y="67" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.31" />
+    <rect x="847" y="67" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.47" />
+    <circle cx="930" cy="90" r="23" fill="#fab387" opacity="0.5" />
+    <rect x="1087" y="67" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.41" />
+    <rect x="7" y="127" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.41" />
+    <rect x="247" y="127" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.17" />
+    <rect x="487" y="127" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.33" />
+    <rect x="607" y="127" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.24" />
+    <rect x="727" y="127" width="46" height="46" rx="8" fill="#fab387" opacity="0.38" />
+    <circle cx="810" cy="150" r="23" fill="#89b4fa" opacity="0.5" />
+    <circle cx="870" cy="150" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="127" y="187" width="46" height="46" rx="8" fill="#fab387" opacity="0.25" />
+    <rect x="187" y="187" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.32" />
+    <rect x="247" y="187" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.28" />
+    <rect x="367" y="187" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.49" />
+    <circle cx="450" cy="210" r="23" fill="#89b4fa" opacity="0.5" />
+    <circle cx="750" cy="210" r="23" fill="#fab387" opacity="0.5" />
+    <circle cx="810" cy="210" r="23" fill="#f5c2e7" opacity="0.5" />
+    <rect x="67" y="247" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.36" />
+    <rect x="187" y="247" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.17" />
+    <circle cx="330" cy="270" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="427" y="247" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.21" />
+    <rect x="487" y="247" width="46" height="46" rx="8" fill="#fab387" opacity="0.35" />
+    <rect x="607" y="247" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.27" />
+    <rect x="667" y="247" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.16" />
+    <rect x="787" y="247" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.19" />
+    <rect x="907" y="247" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.19" />
+    <rect x="967" y="247" width="46" height="46" rx="8" fill="#fab387" opacity="0.48" />
+    <rect x="1027" y="247" width="46" height="46" rx="8" fill="#fab387" opacity="0.31" />
+    <rect x="1147" y="247" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.15" />
+    <rect x="67" y="307" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.48" />
+    <rect x="247" y="307" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.46" />
+    <rect x="307" y="307" width="46" height="46" rx="8" fill="#fab387" opacity="0.32" />
+    <rect x="367" y="307" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.19" />
+    <rect x="607" y="307" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.22" />
+    <circle cx="210" cy="390" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="427" y="367" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.30" />
+    <rect x="667" y="367" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.43" />
+    <rect x="727" y="367" width="46" height="46" rx="8" fill="#fab387" opacity="0.35" />
+    <circle cx="810" cy="390" r="23" fill="#f5c2e7" opacity="0.5" />
+    <rect x="1027" y="367" width="46" height="46" rx="8" fill="#fab387" opacity="0.42" />
+    <rect x="1147" y="367" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.48" />
+    <rect x="7" y="427" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.25" />
+    <circle cx="450" cy="450" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="487" y="427" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.32" />
+    <rect x="607" y="427" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.30" />
+    <rect x="727" y="427" width="46" height="46" rx="8" fill="#fab387" opacity="0.40" />
+    <rect x="787" y="427" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.26" />
+    <circle cx="870" cy="450" r="23" fill="#fab387" opacity="0.5" />
+    <rect x="907" y="427" width="46" height="46" rx="8" fill="#fab387" opacity="0.19" />
+    <rect x="1027" y="427" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.36" />
+    <rect x="367" y="487" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.20" />
+    <rect x="487" y="487" width="46" height="46" rx="8" fill="#fab387" opacity="0.46" />
+    <circle cx="630" cy="510" r="23" fill="#f5c2e7" opacity="0.5" />
+    <rect x="787" y="487" width="46" height="46" rx="8" fill="#fab387" opacity="0.43" />
+    <circle cx="870" cy="510" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="907" y="487" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.40" />
+    <circle cx="90" cy="570" r="23" fill="#89b4fa" opacity="0.5" />
+    <rect x="187" y="547" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.37" />
+    <rect x="307" y="547" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.49" />
+    <rect x="487" y="547" width="46" height="46" rx="8" fill="#fab387" opacity="0.45" />
+    <rect x="607" y="547" width="46" height="46" rx="8" fill="#fab387" opacity="0.31" />
+    <rect x="667" y="547" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.26" />
+    <rect x="727" y="547" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.42" />
+    <rect x="787" y="547" width="46" height="46" rx="8" fill="#fab387" opacity="0.39" />
+    <rect x="847" y="547" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.31" />
+    <rect x="907" y="547" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.31" />
+    <rect x="967" y="547" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.40" />
+    <rect x="1087" y="547" width="46" height="46" rx="8" fill="#fab387" opacity="0.36" />
+    <rect x="1147" y="547" width="46" height="46" rx="8" fill="#fab387" opacity="0.19" />
+    <rect x="7" y="607" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.15" />
+    <rect x="427" y="607" width="46" height="46" rx="8" fill="#fab387" opacity="0.22" />
+    <rect x="547" y="607" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.29" />
+    <rect x="787" y="607" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.49" />
+    <rect x="907" y="607" width="46" height="46" rx="8" fill="#89b4fa" opacity="0.42" />
+    <rect x="1027" y="607" width="46" height="46" rx="8" fill="#fab387" opacity="0.16" />
+    <rect x="1147" y="607" width="46" height="46" rx="8" fill="#f5c2e7" opacity="0.36" />
+  </g>
+  <rect x="90" y="165" width="1020" height="300" rx="24" fill="#181825" fill-opacity="0.82" stroke="#89b4fa" stroke-opacity="0.8" stroke-width="3" />
+  <g font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace">
+    <text x="600" y="298" text-anchor="middle" font-size="56" font-weight="700" fill="#cdd6f4">Customizing AstroPaper</text>
+    <text x="600" y="368" text-anchor="middle" font-size="56" font-weight="700" fill="#cdd6f4">theme color schemes</text>
+  </g>
+</svg>

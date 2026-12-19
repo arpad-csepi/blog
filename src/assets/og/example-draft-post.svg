@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Example Draft Post">
+  <title>Example Draft Post</title>
+  <rect width="1200" height="630" fill="#1e1e2e" />
+  <g>
+    <circle cx="970" cy="355" r="60" fill="none" stroke="#f38ba8" stroke-width="2.4" opacity="0.55" />
+    <circle cx="970" cy="355" r="115" fill="none" stroke="#f9e2af" stroke-width="3.9" opacity="0.51" />
+    <circle cx="970" cy="355" r="170" fill="none" stroke="#94e2d5" stroke-width="2.3" opacity="0.47" />
+    <circle cx="970" cy="355" r="225" fill="none" stroke="#f38ba8" stroke-width="5.0" opacity="0.43" />
+    <circle cx="970" cy="355" r="280" fill="none" stroke="#f9e2af" stroke-width="3.5" opacity="0.39" />
+    <circle cx="970" cy="355" r="335" fill="none" stroke="#94e2d5" stroke-width="4.8" opacity="0.35" />
+    <circle cx="970" cy="355" r="390" fill="none" stroke="#f38ba8" stroke-width="3.1" opacity="0.31" />
+    <circle cx="970" cy="355" r="445" fill="none" stroke="#f9e2af" stroke-width="4.3" opacity="0.27" />
+    <circle cx="970" cy="355" r="500" fill="none" stroke="#94e2d5" stroke-width="4.4" opacity="0.23" />
+    <circle cx="491" cy="173" r="9" fill="#f38ba8" opacity="0.7" />
+    <circle cx="50" cy="107" r="15" fill="#f9e2af" opacity="0.7" />
+    <circle cx="774" cy="396" r="13" fill="#94e2d5" opacity="0.7" />
+    <circle cx="579" cy="525" r="10" fill="#f38ba8" opacity="0.7" />
+    <circle cx="628" cy="83" r="13" fill="#f9e2af" opacity="0.7" />
+    <circle cx="917" cy="35" r="17" fill="#94e2d5" opacity="0.7" />
+  </g>
+  <rect x="90" y="165" width="1020" height="300" rx="24" fill="#181825" fill-opacity="0.82" stroke="#f38ba8" stroke-opacity="0.8" stroke-width="3" />
+  <g font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace">
+    <text x="600" y="337" text-anchor="middle" font-size="68" font-weight="700" fill="#cdd6f4">Example Draft Post</text>
+  </g>
+</svg>

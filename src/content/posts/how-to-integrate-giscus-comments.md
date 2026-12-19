@@ -11,6 +11,7 @@ tags:
   - blog
   - docs
 description: Comment function on a static blog hosted on GitHub Pages with Giscus.
+ogImage: ../../assets/og/how-to-integrate-giscus-comments.svg
 ---
 
 Hosting a thin static blog on a platform like [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) has numerous advantages, but also takes away some interactivity. Fortunately, [Giscus](https://giscus.app/) exists and offers a way to embed user comments on static sites.
@@ -89,7 +90,8 @@ _AstroPaper_ uses Astro's [client-side routing](https://docs.astro.build/en/guid
   data-repo-id="[ENTER REPO ID HERE]"
   data-category="[ENTER CATEGORY NAME HERE]"
   data-category-id="[ENTER CATEGORY ID HERE]"
-  data-astro-rerun></script>
+  data-astro-rerun
+></script>
 ```
 
 And it's done! You have successfully integrated comments in _AstroPaper_!
