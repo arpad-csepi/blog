@@ -7,8 +7,8 @@ settings:
 overrides:
   css-what: '>=8.1.0'
   esbuild: '>=0.28.1'
+  postcss-selector-parser@<6.1.5: 7.2.1
   fflate@<0.7.5: 0.8.4
-  postcss-selector-parser@<6.1.5: 6.1.6
   semver@>=7.0.0 <7.8.6: 7.8.6
 
 importers:
@@ -3983,7 +3983,7 @@ snapshots:
 
   '@tailwindcss/typography@0.5.20(tailwindcss@4.3.5)':
     dependencies:
-      postcss-selector-parser: 6.1.6
+      postcss-selector-parser: 7.2.1
       tailwindcss: 4.3.5
 
   '@tailwindcss/vite@4.3.5(vite@8.4.2(@types/node@24.13.2)(jiti@2.7.0)(yaml@2.9.1))':
